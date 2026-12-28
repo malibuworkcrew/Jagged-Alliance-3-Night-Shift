@@ -1,0 +1,80 @@
+return PlaceObj('ModDef', {
+	'title', "Night Shift - Four A.I.M. Mercs",
+	'description', "Four new hires with original English voices and portraits. Recruit Relay and Lug for medicine and repairs, or bring in Veterans Iris and Detour for scoped fire and demolition. Each pair has worked together before. Find them on the A.I.M. website.",
+	'image', "Mod/NgtShft/Images/NightShift.png",
+	'id', "NgtShft",
+	'author', "Night Shift",
+	'version_major', 1,
+	'version_minor', 0,
+	'version', 1,
+	'lua_revision', 233360,
+	'saved_with_revision', 366685,
+	'code', { "UnitData/NSh_Relay.lua", "UnitData/NSh_Lug.lua", "UnitData/NSh_Iris.lua", "UnitData/NSh_Detour.lua" },
+	'default_options', {},
+	'has_data', true,
+	'TagMercs', true,
+	'TagMusic&Sound&Voices', true,
+	'saved', 1798426770,
+	'affected_resources', {
+		PlaceObj('ModResourcePreset', {
+			'Class', "AppearancePreset",
+			'Id', "NSh_Relay",
+			'ClassDisplayName', "Appearance preset",
+		}),
+		PlaceObj('ModResourcePreset', {
+			'Class', "UnitDataCompositeDef",
+			'Id', "NSh_Relay",
+			'ClassDisplayName', "Unit",
+		}),
+		PlaceObj('ModResourcePreset', {
+			'Class', "VoiceResponse",
+			'Id', "NSh_Relay",
+			'ClassDisplayName', "Unit voice responses",
+		}),
+		PlaceObj('ModResourcePreset', {
+			'Class', "AppearancePreset",
+			'Id', "NSh_Lug",
+			'ClassDisplayName', "Appearance preset",
+		}),
+		PlaceObj('ModResourcePreset', {
+			'Class', "UnitDataCompositeDef",
+			'Id', "NSh_Lug",
+			'ClassDisplayName', "Unit",
+		}),
+		PlaceObj('ModResourcePreset', {
+			'Class', "VoiceResponse",
+			'Id', "NSh_Lug",
+			'ClassDisplayName', "Unit voice responses",
+		}),
+		PlaceObj('ModResourcePreset', {
+			'Class', "AppearancePreset",
+			'Id', "NSh_Iris",
+			'ClassDisplayName', "Appearance preset",
+		}),
+		PlaceObj('ModResourcePreset', {
+			'Class', "UnitDataCompositeDef",
+			'Id', "NSh_Iris",
+			'ClassDisplayName', "Unit",
+		}),
+		PlaceObj('ModResourcePreset', {
+			'Class', "VoiceResponse",
+			'Id', "NSh_Iris",
+			'ClassDisplayName', "Unit voice responses",
+		}),
+		PlaceObj('ModResourcePreset', {
+			'Class', "AppearancePreset",
+			'Id', "NSh_Detour",
+			'ClassDisplayName', "Appearance preset",
+		}),
+		PlaceObj('ModResourcePreset', {
+			'Class', "UnitDataCompositeDef",
+			'Id', "NSh_Detour",
+			'ClassDisplayName', "Unit",
+		}),
+		PlaceObj('ModResourcePreset', {
+			'Class', "VoiceResponse",
+			'Id', "NSh_Detour",
+			'ClassDisplayName', "Unit voice responses",
+		}),
+	},
+})

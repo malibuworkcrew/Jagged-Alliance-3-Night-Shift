@@ -1,0 +1,88 @@
+{
+  "id": "night",
+  "version": "1.0.0-beta.1",
+  "payloadVersion": "1.0.0",
+  "mods": "Mods",
+  "platform": "proton",
+  "settings": {
+    "Relay": [
+      true,
+      null,
+      "Include Relay in the roster. Keep at least one hire."
+    ],
+    "Lug": [
+      true,
+      null,
+      "Include Lug in the roster. Keep at least one hire."
+    ],
+    "Iris": [
+      true,
+      null,
+      "Include Iris in the roster. Keep at least one hire."
+    ],
+    "Detour": [
+      true,
+      null,
+      "Include Detour in the roster. Keep at least one hire."
+    ],
+    "voices": [
+      true,
+      null,
+      "Register new voice packs and responses."
+    ],
+    "salaryPercent": [
+      100,
+      [
+        25,
+        400
+      ],
+      "Starting salary percentage for all active hires."
+    ]
+  },
+  "identity": "metadata.lua",
+  "game": "Jagged Alliance 3",
+  "title": "Night Shift",
+  "repo": "Jagged-Alliance-3-Night-Shift",
+  "slug": "Night-Shift",
+  "app": "1084160",
+  "folder": "NightShift",
+  "process": [
+    "JA3.exe"
+  ],
+  "folders": [
+    "Jagged Alliance 3"
+  ],
+  "markers": [
+    "JA3.exe"
+  ],
+  "topics": [
+    "jagged-alliance-3",
+    "game-mod",
+    "modding",
+    "tactical-rpg",
+    "strategy",
+    "lua",
+    "modtools"
+  ],
+  "build": "PC ModTools revision 366685",
+  "description": "Jagged Alliance 3 | Night Shift | Recruit four A.I.M. mercenaries with original portraits, starting kits, partner affinities, 201 English voice clips and field reactions.",
+  "features": "Recruit four A.I.M. mercenaries with original portraits, starting kits, partner affinities, 201 English voice clips and field reactions.",
+  "dependency": "Local JA3 Mod Manager. No Workshop subscription required.",
+  "first": "Enable Night Shift in Mod Manager. Open A.I.M. and clear filters. Recruits Relay ($590/day) and Lug ($510) handle medicine and repairs. Veterans Iris ($990) and Detour ($920) cover marksmanship and explosives. Contact each to hear the greeting.",
+  "conflict": "Avoid duplicate NgtShft or NSh_* definitions and total A.I.M. replacements.",
+  "coop": "Use identical files on both machines. Multiplayer hiring and synchronization are unverified.",
+  "saves": "Try a separate campaign save. Continue recruited characters with the same roster enabled.",
+  "limits": "AI-generated voices cover selected events. Some lines share audio. No new quest dialogue.",
+  "plan": "Check all four hires, contract renewals and partner reactions in a live campaign.",
+  "change": "Recruit four A.I.M. mercenaries with original portraits, starting kits, partner affinities, 201 English voice clips and field reactions.",
+  "profile": [
+    "APPDATA",
+    "Jagged Alliance 3"
+  ],
+  "mac": "Jagged Alliance 3",
+  "unique": "NgtShft",
+  "profileNames": [
+    "jagged alliance 3",
+    "jagged alliance 3"
+  ]
+}
